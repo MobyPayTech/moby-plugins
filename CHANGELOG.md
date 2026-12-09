@@ -41,13 +41,38 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [WooCommerce Moby Checkout v3.0] - 2026-12-09
+
+### Added
+- Redesigned Moby payment option on checkout (Blocks and classic): Visa, Mastercard, DuitNow, GrabPay, FPX and Apple Pay logos as SVG, Moby Pay Later pill and "{n}% Cashback" pill
+- Payment description shown when Moby is selected: "Pay with Visa, Mastercard, Online Banking, DuitNow, e-wallets or Moby Pay Later" (filterable via `mobypay_checkout_description`)
+- "Show Apple Pay logo" setting (enabled by default)
+- Responsive layout: logos sit beside the title on wide checkouts and wrap below it on narrow screens
+
+### Changed
+- Moby title and description inherit the merchant theme's font, size, weight and colour so they match other payment methods
+- Plugin styles are scoped to the Moby payment option, protecting logos from theme and WooCommerce image rules
+- CSS and JS assets are versioned by file modification time so browsers load new releases
+
+### Fixed
+- Blocks script URL now built with `plugins_url()` (previously broke on sub-directory installs and custom `wp-content` paths)
+- Blocks payment method no longer registers twice when the script is enqueued under more than one handle
+
+### Removed
+- Unused PNG logo images (replaced by SVGs)
+
+---
+
 ## Plugin Versions
 
 ### WooCommerce - Moby Checkout
 
 | Version | Release Date | Notes |
 |---------|-------------|-------|
-| v1.5 | 2026-02-24 | Latest release |
+| v3.0 | 2026-12-09 | Latest release |
+| v2.0 | - | |
+| v1.6 | - | |
+| v1.5 | 2026-02-24 | |
 
 ### WooCommerce - Price Divider
 
